@@ -56,6 +56,7 @@ A collection of game knowledge bases built for **AI-assisted play**. Load this r
 | 文件夹 Folder | 游戏 Game | 入口 Entry |
 |---|---|---|
 | `缺氧/` | Oxygen Not Included（缺氧）| `缺氧/00_索引与使用说明.md` |
+| `博德之门3/` | Baldur's Gate 3（博德之门3）| `博德之门3/00_索引与使用说明.md` |
 
 ---
 
